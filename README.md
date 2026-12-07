@@ -10,7 +10,7 @@
 
 <p>
   <a href="https://github.com/Ranaji09"><img src="https://img.shields.io/badge/GitHub-Ranaji09-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
-  <a href="https://www.youtube.com/@bkrpoint"><img src="https://img.shields.io/badge/YouTube-BKR%20Point-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://www.youtube.com/@BR-Point"><img src="https://img.shields.io/badge/YouTube-BR%20Point-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://ranarankers.netlify.app/contact"><img src="https://img.shields.io/badge/Contact-RanaRankers-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Contact"/></a>
 </p>
 
